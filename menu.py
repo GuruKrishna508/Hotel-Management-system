@@ -1,0 +1,15 @@
+from tkinter import *
+root=Tk()
+def myfunc():
+    print("Jai sri ram")
+root.geometry("655x355")
+menuu=Menu(root)
+menuu.add_command(label="file",command=myfunc)
+menuu.add_command(label="exit",command=quit)
+root.config(menu=menuu)
+mymen=Menu(root)
+m1=Menu(mymen)
+m1.add_command(label="save",command=myfunc)
+root.config(menu=mymen)
+mymen.add_cascade(label="file",menu=m1)
+root.mainloop()

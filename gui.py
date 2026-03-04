@@ -1,0 +1,11 @@
+from tkinter import *
+root=Tk()
+root.geometry("444x234")
+root.minsize(500,250)
+root.maxsize(900,450)
+a=Label(text="My first GUI")
+a.pack()
+photo=PhotoImage(file="ram lalla.png")
+img=Label(image=photo)
+img.pack()
+root.mainloop()

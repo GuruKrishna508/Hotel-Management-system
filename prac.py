@@ -1,0 +1,18 @@
+from tkinter import *
+root=Tk()
+root.title("Jai Sri Ram")
+root.geometry()
+root.minsize(900,900)
+root.maxsize(900,900)
+a=Label(text="PRACTICE PROGRAM",bg="green",fg="red",padx=25,pady=23)
+a.pack()
+photo1=PhotoImage(file="ram lalla.png")
+img1=Label(image=photo1)
+img1.pack(side='left')
+photo2=PhotoImage(file="1.png")
+img2=Label(image=photo2)                                  
+img2.pack(side="left")
+txt=Label(text="SHIVOHAM",borderwidth=3,relief=SUNKEN)
+txt.pack()
+root.mainloop()
+#font="Arial 16 bold" ->another method
